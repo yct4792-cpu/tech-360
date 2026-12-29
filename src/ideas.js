@@ -1,6 +1,5 @@
 // Further topics for the same kind of app. [icon, name, what a child would explore]
 export default [
-['🫀','Human Body 360|人体 360','Skeleton, heart, lungs and brain in x-ray; follow a bite of food or a drop of blood.|透视骨骼、心肺和大脑，跟着一口食物或一滴血旅行。'],
 ['🪐','Space & Solar System 360|太空 360','Planets, moon phases, the inside of the Sun, space stations.|行星、月相、太阳内部和空间站。'],
 ['🐙','Ocean 360|海洋 360','Dive from coral reefs to the deepest trench; inside a whale.|从珊瑚礁潜到最深海沟，看鲸鱼身体内部。'],
 ['🐝','Insects & Tiny Life 360|昆虫与微观 360','Inside a beehive and an ant nest; germs and cells.|蜂巢、蚁穴内部，细菌与细胞。'],
