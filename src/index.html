@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>科技 360 · Tech 360</title>
+<meta name="claude:search" content="A bilingual Chinese and English 3D encyclopedia for children about how everyday technology works, such as phones, satellites, fridges and rockets. Turn and x-ray each model, take it apart, follow an animated journey to the user and answer quizzes. Bright light design with bottom tabs.">
+<meta name="theme-color" content="#1667b7">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tech 360">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="top"><a class="brand" href="#home">🔬 科技 360</a>
+<div id="langs" role="group" aria-label="Language"><button data-l="zh">中</button><button data-l="en">EN</button><button data-l="both">中·EN</button></div>
+<button id="theme" aria-label="Dark mode">🌓</button></header>
+<main id="view"></main>
+<nav id="nav"><a href="#home"><i>🧭</i><span></span></a><a href="#quiz"><i>❓</i><span></span></a><a href="#ideas"><i>✨</i><span></span></a><a href="#about"><i>ℹ️</i><span></span></a></nav>
+<script>/*JS*/</script>
+<script>
+(function(){var nav=document.querySelector('nav');if(!nav)return;
+function fix(){nav.style.paddingBottom='';var lift=0;
+nav.querySelectorAll('a,button').forEach(function(l){var b=l.getBoundingClientRect();
+[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(function(pt){
+var el=document.elementFromPoint(pt[0],pt[1]);
+if(el&&!nav.contains(el)&&el!==document.body&&el!==document.documentElement){var o=el.getBoundingClientRect();
+if(o.height<window.innerHeight*0.5){lift=Math.max(lift,window.innerHeight-o.top+8);}}});});
+lift=Math.min(lift,180);if(lift){nav.style.paddingBottom='calc('+lift+'px + env(safe-area-inset-bottom))';}}
+window.addEventListener('load',fix);window.addEventListener('resize',fix);
+[600,1500,3000,6000].forEach(function(t){setTimeout(fix,t);});})();
+</script>
+</body>
+</html>
